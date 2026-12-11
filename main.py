@@ -30,7 +30,7 @@ def add_task(tasks):
     
 def show_tasks(tasks):
     if len(tasks) == 0:
-        print("No tasks found")
+        print("No tasks found, Try again")
     for number, task in enumerate(tasks, start=1):
         print(f"{number}. {task['title']} | {'Completed' if task['completed'] else 'Pending'} | {task['priority']} | {task['due_date']} ")
     print()
